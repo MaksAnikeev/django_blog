@@ -1,0 +1,16 @@
+environs
+Django
+more-itertools
+requests
+django-rest-framework
+dj-database-url
+psycopg2
+django-ninja
+django-ninja-jwt
+django-ninja-extra
+django-phonenumber-field[phonenumbers]
+pillow
+pytest
+pytest-django
+pytest-env
+gunicorn
